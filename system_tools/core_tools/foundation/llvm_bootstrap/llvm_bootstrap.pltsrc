@@ -11,7 +11,7 @@ repo = [
   "llvm_bootstrap::git+https://github.com/llvm/llvm-project#branch=main",
 ]
 
-[source.llvm.last_known]
+[source.llvm_bootstrap.last_known]
 tag   = ""
 hash  = ""
 
@@ -25,8 +25,8 @@ cmake -G Ninja -S llvm -B build \
   -DCMAKE_BUILD_TYPE=Release \
   -DLLVM_ENABLE_PROJECTS="clang;lld;lldb" \
   -DLLVM_ENABLE_RUNTIMES="all" \
-  -DLLVM_INSTALL_BINUTILS_SYMLINK=ON \
-  -DLLVM_INSTALL_CCTOOLS_SYMLINK=ON \
+  -DLLVM_INSTALL_BINUTILS_SYMLINKS=ON \
+  -DLLVM_INSTALL_CCTOOLS_SYMLINKS=ON \
   -DLLVM_TARGETS_TO_BUILD="X86" \
   -DLLVM_DEFAULT_TARGET_TRIPLE="x86_64-linux-musl" \
   -DLLVM_PARALLEL_COMPILE_JOBS="$JOBS" \
